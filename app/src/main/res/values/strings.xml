@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SQLitePractice</string>
+    <string name="hint_name">Введите имя</string>
+    <string name="hint_email">Введите email</string>
+    <string name="hint_age">Введите возраст</string>
+    <string name="hint_salary">Введите зарплату</string>
+    <string name="btn_add">Добавить</string>
+    <string name="btn_read">Читать</string>
+    <string name="btn_clear">Очистить</string>
+    <string name="tv_result">Результат будет здесь</string>
+    <string name="title">Работа с SQLite</string>
+</resources>
